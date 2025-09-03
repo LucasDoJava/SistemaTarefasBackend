@@ -1,0 +1,12 @@
+2025-08-29T04:03:07.223Z - Enviado para: veronicabatistadasilva@gmail.com, Equipe: Equipe frontend
+2025-08-29T04:09:59.534Z - Enviado para: veronicabatistadasilva@gmail.com, Equipe: Equipe frontend
+2025-08-29T04:13:20.316Z - Enviado para: veronicabatistadasilva@gmail.com, Equipe: Equipe backend
+2025-08-30T23:51:54.472Z - Enviado para: veronicabatistadasilva@gmail.com, Equipe: Equipe backend
+2025-08-31T00:02:28.481Z - Enviado para: lucas@gmail.com, Equipe: Equipe backend
+2025-08-31T00:16:19.232Z - Enviado para: veronicabatistadasilva@gmail.com, Equipe: Equipe backend
+2025-08-31T00:19:05.992Z - Enviado para: veronicabatistadasilva@gmail.com, Equipe: Equipe backend
+2025-08-31T01:10:27.947Z - Enviado para: veronicabatistadasilva@gmail.com, Equipe: Equipe frontend
+2025-08-31T01:13:24.213Z - Enviado para: lucas@gmail.com, Equipe: Equipe backend
+2025-08-31T01:15:16.942Z - Enviado para: veronicabatistadasilva@gmail.com, Equipe: Equipe backend
+2025-08-31T02:03:09.600Z - Enviado para: veronicabatistadasilva@gmail.com, Equipe: Equipe backend
+2025-09-01T02:40:28.681Z - Enviado para: veronicabatistadasilva@gmail.com, Equipe: Equipe backend
